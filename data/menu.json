@@ -1,0 +1,380 @@
+{
+  "categories": [
+    {
+      "id": "fresh-juices",
+      "name": "Fresh Juices",
+      "description": "Refreshing freshly squeezed juices",
+      "image": "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=800&q=80",
+      "items": [
+        {
+          "id": "mango-juice",
+          "name": "Mango Juice",
+          "description": "Fresh seasonal mangoes blended to perfection",
+          "price": 350,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=80"
+        },
+        {
+          "id": "pomegranate-juice",
+          "name": "Pomegranate Juice",
+          "description": "Pure pomegranate freshly pressed",
+          "price": 450,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1597233721545-e94bcff5c5db?w=600&q=80"
+        },
+        {
+          "id": "sugarcane-juice",
+          "name": "Sugarcane Juice",
+          "description": "Traditional Pakistani sugarcane juice with ginger",
+          "price": 250,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1625865077687-ddf980503dbd?w=600&q=80"
+        },
+        {
+          "id": "orange-juice",
+          "name": "Fresh Orange Juice",
+          "description": "Freshly squeezed orange juice",
+          "price": 320,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=600&q=80"
+        },
+        {
+          "id": "mint-margarita",
+          "name": "Mint Margarita",
+          "description": "Refreshing mint lemonade with a Pakistani twist",
+          "price": 280,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80"
+        },
+        {
+          "id": "peach-juice",
+          "name": "Peach Juice",
+          "description": "Sweet and refreshing peach nectar",
+          "price": 320,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1595981234058-a9302fb97229?w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "ice-cream-shakes",
+      "name": "Ice Cream & Shakes",
+      "description": "Creamy delights and refreshing shakes",
+      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=800&q=80",
+      "items": [
+        {
+          "id": "mango-shake",
+          "name": "Mango Shake",
+          "description": "Creamy mango milkshake with real mango chunks",
+          "price": 450,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=600&q=80"
+        },
+        {
+          "id": "chocolate-shake",
+          "name": "Chocolate Shake",
+          "description": "Rich and creamy chocolate milkshake",
+          "price": 450,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80"
+        },
+        {
+          "id": "oreo-shake",
+          "name": "Oreo Shake",
+          "description": "Creamy shake blended with Oreo cookies",
+          "price": 520,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1577805947697-89e18249d767?w=600&q=80"
+        },
+        {
+          "id": "faluda",
+          "name": "Royal Falooda",
+          "description": "Traditional rose falooda with ice cream, vermicelli, and basil seeds",
+          "price": 650,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?w=600&q=80"
+        },
+        {
+          "id": "kulfi",
+          "name": "Malai Kulfi",
+          "description": "Traditional Pakistani frozen dessert with pistachios",
+          "price": 380,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=600&q=80"
+        },
+        {
+          "id": "ice-cream-scoops",
+          "name": "Ice Cream Scoops",
+          "description": "Premium ice cream - vanilla, chocolate, or strawberry",
+          "price": 280,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "sandwiches",
+      "name": "Sandwiches",
+      "description": "Hearty sandwiches with Pakistani flavors",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&q=80",
+      "items": [
+        {
+          "id": "chicken-tikka-sandwich",
+          "name": "Chicken Tikka Sandwich",
+          "description": "Grilled chicken tikka with mint chutney and fresh veggies",
+          "price": 650,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1521390188846-e2a3a97453a0?w=600&q=80"
+        },
+        {
+          "id": "club-sandwich",
+          "name": "Club Sandwich",
+          "description": "Triple-layered sandwich with chicken, egg, and fresh vegetables",
+          "price": 750,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&q=80"
+        },
+        {
+          "id": "seekh-kebab-sandwich",
+          "name": "Seekh Kebab Sandwich",
+          "description": "Spiced lamb seekh kebab with yogurt sauce",
+          "price": 780,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1554433607-66b5efe9d304?w=600&q=80"
+        },
+        {
+          "id": "chapli-kebab-burger",
+          "name": "Chapli Kebab Burger",
+          "description": "Peshawari chapli kebab served in a brioche bun",
+          "price": 850,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "description": "Traditional Pakistani sweets and desserts",
+      "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80",
+      "items": [
+        {
+          "id": "gulab-jamun",
+          "name": "Gulab Jamun",
+          "description": "Deep-fried milk dumplings soaked in rose syrup",
+          "price": 350,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1666190050158-a0b5c3e80ab5?w=600&q=80"
+        },
+        {
+          "id": "ras-malai",
+          "name": "Ras Malai",
+          "description": "Soft cheese patties in sweetened, cardamom-flavored milk",
+          "price": 450,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=600&q=80"
+        },
+        {
+          "id": "brownie-ice-cream",
+          "name": "Brownie with Ice Cream",
+          "description": "Warm chocolate brownie topped with vanilla ice cream",
+          "price": 580,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80"
+        },
+        {
+          "id": "kheer",
+          "name": "Kheer",
+          "description": "Creamy rice pudding with cardamom and nuts",
+          "price": 380,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80"
+        },
+        {
+          "id": "jalebi",
+          "name": "Jalebi",
+          "description": "Crispy sweet spirals soaked in saffron syrup",
+          "price": 280,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1601303516263-91e2ce2c41e8?w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "signature-dishes",
+      "name": "Signature Dishes",
+      "description": "Our chef's specialty authentic recipes",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80",
+      "items": [
+        {
+          "id": "chicken-biryani",
+          "name": "Chicken Biryani",
+          "description": "Aromatic basmati rice layered with spiced chicken, saffron, and fried onions",
+          "price": 850,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80"
+        },
+        {
+          "id": "mutton-biryani",
+          "name": "Mutton Biryani",
+          "description": "Slow-cooked lamb with fragrant rice and traditional spices",
+          "price": 1150,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1642821373181-696a54913e93?w=600&q=80"
+        },
+        {
+          "id": "nihari",
+          "name": "Nihari",
+          "description": "Slow-cooked beef stew, a Mughal royal delicacy served with naan",
+          "price": 980,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1545247181-516773cae754?w=600&q=80"
+        },
+        {
+          "id": "haleem",
+          "name": "Haleem",
+          "description": "Rich slow-cooked meat and lentil stew with aromatic spices",
+          "price": 750,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80"
+        },
+        {
+          "id": "karahi-chicken",
+          "name": "Chicken Karahi",
+          "description": "Wok-tossed chicken with tomatoes, ginger, and green chilies",
+          "price": 1250,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80"
+        },
+        {
+          "id": "seekh-kebab",
+          "name": "Seekh Kebab Platter",
+          "description": "Grilled spiced lamb kebabs served with naan and chutney",
+          "price": 950,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "wraps",
+      "name": "Wraps",
+      "description": "Delicious wraps with authentic fillings",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&q=80",
+      "items": [
+        {
+          "id": "chicken-shawarma",
+          "name": "Chicken Shawarma Wrap",
+          "description": "Marinated chicken with garlic sauce and pickled vegetables",
+          "price": 550,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=600&q=80"
+        },
+        {
+          "id": "beef-shawarma",
+          "name": "Beef Shawarma Wrap",
+          "description": "Tender beef with tahini sauce and fresh vegetables",
+          "price": 650,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600&q=80"
+        },
+        {
+          "id": "falafel-wrap",
+          "name": "Falafel Wrap",
+          "description": "Crispy falafel with hummus, tahini, and fresh salad",
+          "price": 480,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1593967853570-670bf5c4a8f2?w=600&q=80"
+        },
+        {
+          "id": "beef-roll",
+          "name": "Beef Paratha Roll",
+          "description": "Spiced beef wrapped in flaky paratha with onions and chutney",
+          "price": 580,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "description": "Pakistani-fusion pizzas with unique toppings",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80",
+      "items": [
+        {
+          "id": "tikka-pizza",
+          "name": "Chicken Tikka Pizza",
+          "description": "Tandoori chicken tikka, bell peppers, and mozzarella",
+          "price": 1450,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80"
+        },
+        {
+          "id": "seekh-kebab-pizza",
+          "name": "Seekh Kebab Pizza",
+          "description": "Spiced lamb seekh kebab with onions and green chilies",
+          "price": 1550,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&q=80"
+        },
+        {
+          "id": "achari-pizza",
+          "name": "Achari Chicken Pizza",
+          "description": "Pickle-spiced chicken with jalapeños and special sauce",
+          "price": 1350,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=600&q=80"
+        },
+        {
+          "id": "malai-boti-pizza",
+          "name": "Malai Boti Pizza",
+          "description": "Creamy malai boti chicken with mushrooms and cheese",
+          "price": 1480,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?w=600&q=80"
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "description": "Fusion pasta dishes with Pakistani spices",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80",
+      "items": [
+        {
+          "id": "masala-pasta",
+          "name": "Masala Pasta",
+          "description": "Penne in spicy tomato masala sauce with vegetables",
+          "price": 780,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=600&q=80"
+        },
+        {
+          "id": "tikka-alfredo",
+          "name": "Tikka Alfredo",
+          "description": "Creamy alfredo with grilled chicken tikka pieces",
+          "price": 950,
+          "featured": true,
+          "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=600&q=80"
+        },
+        {
+          "id": "karahi-pasta",
+          "name": "Chicken Karahi Pasta",
+          "description": "Fusion pasta with karahi-style chicken and peppers",
+          "price": 880,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80"
+        },
+        {
+          "id": "white-sauce-pasta",
+          "name": "Creamy White Sauce Pasta",
+          "description": "Classic creamy pasta with garlic and herbs",
+          "price": 720,
+          "featured": false,
+          "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=600&q=80"
+        }
+      ]
+    }
+  ]
+}
